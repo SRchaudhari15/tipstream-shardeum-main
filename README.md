@@ -1,67 +1,88 @@
+# TipStream - Micro-Tipping App for Creators on Shardeum
 
+## Overview
+TipStream is a modern, fully responsive Single Page Application (SPA) that enables fans to send instant micro-tips to creators using Shardeum’s fast, scalable, and low-fee blockchain network. The platform offers seamless wallet integration, real-time tipping notifications, dynamic QR code generation for creator tip pages, and transparent on-chain tip tracking.
 
-## Project info
+This open-source project is designed for the future of creator monetization, combining an intuitive user experience with blockchain transparency and decentralized security.
 
-**URL**: https://lovable.dev/projects/cd7e9c38-e034-4659-9f88-24fa49380740
+---
 
-## How can I edit this code?
+## Features
+- **Real-time Micro-Tipping:** Instant tip processing and confirmation using Shardeum blockchain.
+- **Wallet Integration:** Connect via MetaMask, WalletConnect, and other Web3 wallets securely.
+- **Dynamic QR Codes:** Creators get personalized QR codes for easy tipping link sharing.
+- **Interactive Tipping Dashboards:** Live tip feeds, earnings analytics, and tipping history for creators and tippers.
+- **Transparency Ledger:** Publicly verifiable tipping events streamed directly from blockchain.
+- **Responsive & Accessible UI:** Mobile-first design with dark/light mode toggles, ARIA compliance, and keyboard navigation.
+- **Rich Animations:** Smooth micro-interactions powered by Framer Motion / GSAP.
+- **Fully Interactive SPA:** Smooth client-side routing with React/Next.js/Vue.js and real-time UI updates.
 
-There are several ways of editing your application.
+---
 
-**Use your preferred IDE**
+## Tech Stack
+| Feature               | Technology / Library             |
+|-----------------------|--------------------------------|
+| Frontend Framework    | React / Next.js / Vue.js         |
+| State Management      | Redux / Context API / Pinia       |
+| Blockchain Interaction| ethers.js with Shardeum RPC       |
+| Wallet Integration    | Web3modal, MetaMask, WalletConnect |
+| QR Code Generation    | qrcode.react / vue-qrcode         |
+| Animations            | Framer Motion / GSAP              |
+| Real-time Updates     | WebSocket / Alchemy Notify API   |
+| Styling               | TailwindCSS / Styled-Components  |
+| Accessibility         | ARIA standards, ESLint plugins   |
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Getting Started
 
-Follow these steps:
+### Prerequisites
+- Node.js >= 16.x
+- npm or yarn
+- MetaMask or compatible Web3 wallet
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Installation
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Running Locally
+Open http://localhost:3000 in your browser to access the app.
 
-# Step 3: Install the necessary dependencies.
-npm i
+### Build for Production
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+---
 
-**Edit a file directly in GitHub**
+## Usage
+- Creators can register and generate personalized tip pages and QR codes.
+- Tippers connect their wallets, browse creators, and send micro-tips with real-time confirmation.
+- Dashboards update live with tip activity and earnings.
+- Explore transparency ledger to audit tipping history publicly on-chain.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## Project Structure
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## Contributing
+Contributions are welcome! Please open issues or submit pull requests with improvements, bug fixes, or feature suggestions.
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## License
+MIT License
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/cd7e9c38-e034-4659-9f88-24fa49380740) and click on Share -> Publish.
+## Acknowledgments
+- Powered by [Shardeum](https://shardeum.org) blockchain technology  
+- Web3 tools and wallet providers  
+- Open source community and contributors  
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## Contact
+For questions, issues, or collaborations, please contact [your.email@example.com].
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project aims to revolutionize the creator economy with instant, affordable, and transparent micro-tipping worldwide.
+
